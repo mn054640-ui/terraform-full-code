@@ -1,0 +1,22 @@
+
+# Ignore Terraform provider directories everywhere
+**/.terraform/**
+
+# Ignore Terraform state files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Ignore sensitive Terraform variables
+*.tfvars
+*.tfvars.json
+
+# Ignore Terraform crash logs
+crash.log
+crash.*.log
+
+# Ignore local override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
